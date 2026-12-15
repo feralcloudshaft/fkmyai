@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# better-sqlite3 builds a native addon — node-gyp needs python3 + a C/C++ toolchain.
+[phases.setup]
+nixPkgs = ["...", "python3", "gcc", "gnumake"]
